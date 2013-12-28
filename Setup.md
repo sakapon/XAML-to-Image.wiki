@@ -1,4 +1,4 @@
-#### Download project templates
+#### Download Project Templates
 1. Download the latest version of project templates (for Blend and/or for VS) from [Download](https://github.com/sakapon/XAML-to-Image/tree/master/Download).
   * [csXamlToImage_Blend_1.0.0.zip](https://raw.github.com/sakapon/XAML-to-Image/master/Download/csXamlToImage_Blend_1.0.0.zip)
   * [csXamlToImage_VS_1.0.0.zip](https://raw.github.com/sakapon/XAML-to-Image/master/Download/csXamlToImage_VS_1.0.0.zip)
