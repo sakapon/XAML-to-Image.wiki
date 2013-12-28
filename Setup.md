@@ -10,5 +10,6 @@
 
 #### Setup for Visual Studio
 1. Open "%USERPROFILE%\Documents\Visual Studio 2012\Templates\ProjectTemplates\Visual C#" folder.
-1. Make "Windows" folder, and copy csXamlToImage_VS_xxx.zip there.
+1. Make "Windows" folder.
+1. Copy csXamlToImage_VS_xxx.zip to "Windows" folder.
   ![ProjectTemplate-VS](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/ProjectTemplate-VS.png)
