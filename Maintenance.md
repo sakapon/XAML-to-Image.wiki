@@ -8,7 +8,7 @@
   * ProjectTemplates\csXamlToImage_VS
 1. Create .zip files on each folder, and save them to Download folder.
 
-#### Reference
+#### References
 Original project templates:
 * C:\Program Files (x86)\Microsoft Visual Studio 11.0\Blend\ProjectTemplates
 * C:\Program Files (x86)\Microsoft Visual Studio 11.0\Common7\IDE\ProjectTemplates
