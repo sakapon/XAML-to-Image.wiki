@@ -1,3 +1,3 @@
 ### XAML to Image wiki
 
-* [Maintenance](Maintenance)
+* [Maintenance](wiki/Maintenance)
