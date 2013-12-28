@@ -1,6 +1,13 @@
 #### Settings
 There are some settings on MainWindow.xaml:
-* **File name** indicates a basis of names of image files.  
+* **File name** indicates a basis of names of image files. The extension must be any one of the following:
+  * .png
+  * .bmp
+  * .gif
+  * .jpeg, .jpg, .jpe
+  * .tiff, .tif
+  * .wdp, .hdp
+
   The value is given by FileNameText.Text property.
 * **Black version** indicates whether this app creates black version of images, that is, images with blackened shapes.  
   The value is given by CreateBlackCheck.IsChecked property.
