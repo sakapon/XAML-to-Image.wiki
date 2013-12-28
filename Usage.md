@@ -32,3 +32,6 @@ The following sample shows some variations:
 
 The output is shown below:  
 ![Output-Slimeknight](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/Output-Slimeknight.png)
+
+#### Sample Files
+The files of samples shown above are saved to [Images](https://github.com/sakapon/XAML-to-Image/tree/master/Images).
