@@ -2,7 +2,7 @@
 
 1. Modify code or contents.
 1. Export the project template from Visual Studio, and save it to ProjectTemplates\Exported folder.
-  ![VS-ExportTemplate](Images/Preview/VS-ExportTemplate.png)
+  ![VS-ExportTemplate](../../Images/Preview/VS-ExportTemplate.png)
 1. Reflect the changeset to the following folders:
   * ProjectTemplates\csXamlToImage_Blend
   * ProjectTemplates\csXamlToImage_VS
