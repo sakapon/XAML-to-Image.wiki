@@ -1,4 +1,4 @@
-### How to maintain "XAML to Image"
+#### How to maintain "XAML to Image"
 
 1. Modify code or contents.
 1. Export the project template from Visual Studio, and save it to ProjectTemplates\Exported folder.
