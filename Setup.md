@@ -3,12 +3,12 @@
   * [csXamlToImage_Blend_1.0.0.zip](https://raw.github.com/sakapon/XAML-to-Image/master/Download/csXamlToImage_Blend_1.0.0.zip)
   * [csXamlToImage_VS_1.0.0.zip](https://raw.github.com/sakapon/XAML-to-Image/master/Download/csXamlToImage_VS_1.0.0.zip)
 
-#### Settings for Blend
+#### Setup for Blend
 1. Open "%USERPROFILE%\Documents\Visual Studio 2012\Blend\ProjectTemplates" folder.
 1. Copy csXamlToImage_Blend_xxx.zip there.
   ![ProjectTemplate-Blend](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/ProjectTemplate-Blend.png)
 
-#### Settings for Visual Studio
+#### Setup for Visual Studio
 1. Open "%USERPROFILE%\Documents\Visual Studio 2012\Templates\ProjectTemplates\Visual C#" folder.
 1. Make "Windows" folder, and copy csXamlToImage_VS_xxx.zip there.
   ![ProjectTemplate-VS](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/ProjectTemplate-VS.png)
