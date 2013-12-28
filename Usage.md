@@ -9,5 +9,19 @@ There are some settings on MainWindow.xaml:
 
 ![Blend-Settings](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/Blend-Settings.png)
 
-#### Design images
-T.B.D.
+The output is shown below:  
+![Output-mic](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/Output-mic.png)
+
+#### Design Images
+You can design images as you like, on the Canvas named "MainCanvas".  
+![Blend-mic](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/Blend-mic.png)
+
+The following sample shows some variations:
+* Set both Width and Height of the parent Border to 300.
+* Set Background of MainCanvas to White.
+* Use an existing image file.
+
+![Blend-Slimeknight](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/Blend-Slimeknight.png)
+
+The output is shown below:  
+![Output-Slimeknight](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/Output-Slimeknight.png)
