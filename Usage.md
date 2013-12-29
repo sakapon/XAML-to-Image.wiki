@@ -1,4 +1,4 @@
-#### Basic Operation
+#### Basic Operations
 See [First Steps](First-Steps) at the beginning.
 
 #### Settings
