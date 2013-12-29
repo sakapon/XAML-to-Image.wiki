@@ -1,5 +1,5 @@
 #### Basic Operation
-See [First Steps](wiki/First-Steps) at the beginning.
+See [First Steps](First-Steps) at the beginning.
 
 #### Settings
 There are some settings on MainWindow.xaml:
