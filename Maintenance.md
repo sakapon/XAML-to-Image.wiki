@@ -6,7 +6,7 @@
 1. Reflect the changeset to the following folders:
   * [ProjectTemplates\csXamlToImage_Blend](https://github.com/sakapon/XAML-to-Image/tree/master/ProjectTemplates/csXamlToImage_Blend)
   * [ProjectTemplates\csXamlToImage_VS](https://github.com/sakapon/XAML-to-Image/tree/master/ProjectTemplates/csXamlToImage_VS)
-1. Create .zip files on each folder, and save them to Download folder.
+1. Create .zip files on each folder, and save them to [Download](https://github.com/sakapon/XAML-to-Image/tree/master/Download) folder.
 
 #### References
 Original project templates:
