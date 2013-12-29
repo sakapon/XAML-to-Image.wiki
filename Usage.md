@@ -1,3 +1,6 @@
+#### Basic Operation
+See [First Steps](wiki/First-Steps) at the beginning.
+
 #### Settings
 There are some settings on MainWindow.xaml:
 * **File name** indicates a basis of names of image files. The extension must be any one of the following:
