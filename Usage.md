@@ -10,6 +10,7 @@ There are some settings on MainWindow.xaml:
   * .jpeg, .jpg, .jpe
   * .tiff, .tif
   * .wdp, .hdp
+  * .ico
 
   The value is given by FileNameText.Text property.
 * **Black version** indicates whether this app creates black version of images, that is, images with blackened shapes.  
