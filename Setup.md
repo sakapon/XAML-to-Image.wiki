@@ -13,3 +13,8 @@
 1. Make "Windows" folder.
 1. Copy csXamlToImage_VS_xxx.zip to "Windows" folder.
   ![ProjectTemplate-VS](https://raw.github.com/sakapon/XAML-to-Image/master/Images/Preview/ProjectTemplate-VS.png)
+
+#### System Requirements
+- Blend for Visual Studio 2012 and 2013
+  - Blend for Visual Studio 2015 (or later) does not have `Blend\ProjectTemplates` folder.
+- Visual Studio 2012, 2013, 2015 and 2017
